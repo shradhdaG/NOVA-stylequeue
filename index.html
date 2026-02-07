@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LUXE Fashion Store</title>
+   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0e0e0e;
+    color: white;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 70px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+.logo {
+    color: gold;
+    font-size: 28px;
+    letter-spacing: 4px;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(233, 235, 236, 0.7), rgba(248, 241, 241, 0.4)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 80px;
+}
+xyz{
+    text-align: center;
+}
+.hero h1 {
+    font-size: 60px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+.shop {
+    padding: 120px 80px;
+}
+
+.shop h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.products {
+    display: flex;
+    gap: 35px;
+}
+
+.card {
+    width: 280px;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 18px;
+    padding: 18px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+.card p {
+    color: gold;
+    margin: 5px 0;
+}
+
+.card button {
+    width: 100%;
+    padding: 10px;
+    background: gold;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+}
+.cart {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 350px;
+    height: 100%;
+    background: #000;
+    padding: 30px;
+    transition: 0.4s;
+}
+
+.cart ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.cart button {
+    width: 100%;
+    padding: 10px;
+    background: gold;
+    border: none;
+}
+       
+        .contact-container {
+            max-width: 500px;
+            background: #fff;
+            padding: 25px;
+            margin: 50px auto;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #000;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #007BFF;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        .about-container {
+            max-width: 900px;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #000;
+        }
+        p {
+            line-height: 1.6;
+            color: #555;
+        }
+        .about-section {
+            margin-top: 30px;
+        }
+        .about-section h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .abc{
+            text-align: center;
+        }
+        .search-icon {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    position: relative;
+}
+
+.search-icon {
+    content: "";
+    width:8px;
+    height: 2px;
+    background: #000;
+    position: absolute;
+    right: -6px;
+    bottom: -2px;
+    transform: rotate(50deg);
+}
+
+   </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">NOVA</div>
+    <nav>
+        <div class="search-icon">search</div>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+        <a href="#kids">Kids</a>
+        <a href="#AboutUS">Contact US</a>
+        <a href="#ContactUs">About US</a>
+        <a href="#" id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Latest & Luxury Fashion Redefined</h1>
+    <p class="xyz">Exclusive collections for Men, Women & Kids</p>
+</section>
+
+
+<section class="shop" id="men">
+    <h2>Men Collection</h2>
+    <div class="products">
+        <div class="card">
+            <img src="images/men1.jpg" alt="Men Suit">
+            <h3>Classic Suit</h3>
+            <p>$4200</p>
+            <button onclick="addToCart('Men Classic Suit',4200)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/men2.jpg" alt="Formal">
+            <h3>Formal</h3>
+            <p>$4100</p>
+            <button onclick="addToCart('Men Formal',4100)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/men3.jpg" alt="Men T-Shirt">
+            <h3>T-Shirt</h3>
+            <p>$600</p>
+            <button onclick="addToCart('Men Men T-Shirt',600)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/men4.jpg" alt="Men Jacket">
+            <h3>Leather Jacket</h3>
+            <p>$800</p>
+            <button onclick="addToCart('Men Leather Jacket',800)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section class="shop" id="women">
+    <h2>Women Collection</h2>
+    <div class="products">
+        <div class="card">
+            <img src="images/women1.jpg" alt="Women Dress">
+            <h3>Designer Dress</h3>
+            <p>$350</p>
+            <button onclick="addToCart('Designer Dress',350)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/women2.jpg" alt="Women Coat">
+            <h3>Suit</h3>
+            <p>$290</p>
+            <button onclick="addToCart('Women Suit',290)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/women3.jpg" alt="Women Coat">
+            <h3>Maharashtrain</h3>
+            <p>$4900</p>
+            <button onclick="addToCart('Women Maharashtrain',4900)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/women4.jpg" alt="Women Coat">
+            <h3>south Indian</h3>
+            <p>$5000</p>
+            <button onclick="addToCart('Women south Indian',5000)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section class="shop" id="kids">
+    <h2>Kids Collection</h2>
+    <div class="products">
+        <div class="card">
+            <img src="images/kid1.jpg" alt="Kids Wear">
+            <h3>Kids Party Wear</h3>
+            <p>$150</p>
+            <button onclick="addToCart('Kids Party Wear',150)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/kid2.jpg" alt="Kids Casual">
+            <h3>Traditional set Boy</h3>
+            <p>$2000</p>
+            <button onclick="addToCart('Traditional set Boy',2000)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/kid3.jpg" alt="Kids Casual">
+            <h3>stylish</h3>
+            <p>$200</p>
+            <button onclick="addToCart('stylish',2000)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="images/kid4.jpg" alt="Kids Casual">
+            <h3>Traditional Set Girl</h3>
+            <p>$2000</p>
+            <button onclick="addToCart('Traditional Set Girl',2000)">Add to Cart</button>
+        </div>
+    </div>
+    <section class="shop" id="#AboutUS">
+    <div class="about-container" id="#AboutUS">
+    
+        <p>
+            <h1>About Us</h1>
+        </p>
+        <p>
+            Welcome to <strong>NOVA</strong>!  
+            We are dedicated to providing high-quality products and services
+            that help our customers achieve their goals.
+        </p>
+    
+        <div class="about-section">
+            <h3>Who We Are??</h3>
+            <p>
+                We are a passionate team of professionals committed to innovation,
+                quality, and customer satisfaction.
+            </p>
+        </div>
+      
+        <div class="about-section">
+            <h3>Why Choose Us</h3>
+            <p>
+                ✔ Experienced team<br>
+                ✔ Customer-focused approach<br>
+                ✔ Affordable and reliable services
+            </p>
+        </div>
+    </div>
+</section>
+    <section class="shop" id="ContactUs">
+    <div class="contact-container" id="ContactUs">
+        <h2 class="pqr">Contact Us</h2>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="subject" placeholder="Subject">
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+    
+</section>
+
+<div class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: $<span id="total">0</span></h3>
+    <button onclick="closeCart()">Close</button>
+</div>
+
+<script>
+let total = 0;
+let count = 0;
+
+function addToCart(name, price) {
+    count++;
+    total += price;
+
+    document.getElementById("cart-count").innerText = count;
+    document.getElementById("total").innerText = total;
+
+    let item = document.createElement("li");
+    item.innerText = `${name} - $${price}`;
+    document.getElementById("cart-items").appendChild(item);
+
+    document.getElementById("cart").style.right = "0";
+}
+
+document.getElementById("cart-btn").onclick = () => {
+    document.getElementById("cart").style.right = "0";
+};
+
+function closeCart() {
+    document.getElementById("cart").style.right = "-350px";
+}
+
+</script>
+<footer class="abc">
+   <h2> | 2026 @Designed By:-SHRADHDA GADVE</h2>
+</footer>
+</body>
+</html>
+
